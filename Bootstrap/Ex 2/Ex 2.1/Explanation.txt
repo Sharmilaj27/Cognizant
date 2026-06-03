@@ -1,0 +1,26 @@
+CSS Folder
+
+Contains:
+
+bootstrap.min.css
+Used for styling layouts, buttons, grids, forms, etc.
+JS Folder
+
+Contains:
+
+bootstrap.bundle.min.js
+Used for:
+modals
+dropdowns
+carousel
+collapse navbar
+Icons Folder
+
+Contains Bootstrap Icons:
+
+SVG icon files
+icon fonts
+
+Example:
+
+<i class="bi bi-house"></i>

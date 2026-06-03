@@ -1,0 +1,29 @@
+/* Customized Bootstrap Theme */
+
+body{
+    background:#f1f3f5;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    margin-top:60px;
+    text-align:center;
+}
+
+.btn-primary{
+    background:#ff5722;
+    border:none;
+    border-radius:20px;
+    padding:12px 30px;
+    font-size:18px;
+}
+
+.btn-primary:hover{
+    background:#e64a19;
+}
+
+.card{
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}

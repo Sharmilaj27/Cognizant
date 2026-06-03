@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Promo Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            margin-top: 40px;
+        }
+
+        video {
+            border: 4px solid black;
+            border-radius: 10px;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h2>Community Event Promo</h2>
+
+        <!-- Video -->
+        <video width="500"
+            controls
+            oncanplay="videoReady()">
+
+            <source src="event-video.mp4" type="video/mp4">
+
+            Your browser does not support video.
+        </video>
+
+        <p id="message"></p>
+
+        <!-- Sample Form Field -->
+        <br>
+        <input type="text"
+            placeholder="Enter your name">
+
+    </div>
+
+    <script>
+
+        // oncanplay event
+        function videoReady() {
+            document.getElementById("message").innerHTML =
+                "Video ready to play";
+        }
+
+        // onbeforeunload event
+        window.onbeforeunload = function () {
+            return "You have unsaved changes. Are you sure you want to leave?";
+        };
+    </script>
+</body>
+</html>

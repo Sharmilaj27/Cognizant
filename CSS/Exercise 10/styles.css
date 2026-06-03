@@ -1,0 +1,101 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+
+/* Header styling */
+header {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 3vh;
+}
+
+
+/* Navigation styling */
+.nav-menu {
+    list-style-type: none;
+    background-color: #333;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+
+/* Navigation items */
+.nav-menu li {
+    display: inline-block;
+    padding: 2vh 2vw;
+}
+
+
+/* Navigation links */
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Event container using Flexbox */
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 4vh 2vw;
+}
+
+
+/* Event card styling */
+.eventCard {
+    background-color: white;
+    width: 30%;
+    padding: 2vh;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+/* Image styling */
+.eventCard img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    /* Stack navigation vertically */
+    .nav-menu li {
+        display: black;
+        padding: 15px;
+    }
+
+    /* Reduce card width */
+    .eventCard {
+        width: 90%;
+    }
+
+    /* Reduce font size */
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+    /* Reduce image size */
+    .eventCard img {
+
+        width: 80%;
+    }
+}

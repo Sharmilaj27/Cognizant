@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debugging Example</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+            margin: 50px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="box">
+        Debug Box
+    </div>
+
+    <button onclick="calculate()">
+        Click Me
+    </button>
+
+    <script>
+
+        function calculate() {
+
+            let a = 10;
+            let b = 20;
+
+            let result = a + b;
+
+            console.log("Value of A:", a);
+            console.log("Value of B:", b);
+            console.log("Result:", result);
+
+            alert("Result = " + result);
+        }
+
+    </script>
+</body>
+</html>

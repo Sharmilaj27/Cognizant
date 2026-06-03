@@ -1,0 +1,49 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+
+
+/* Header styling */
+header {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Controls section */
+.controls {
+    margin-top: 20px;
+}
+
+
+/* Input and select styling */
+select,
+input {
+    padding: 10px;
+    margin-right: 10px;
+}
+
+
+/* Event card styling */
+.eventCard {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+
+/* Button styling */
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}

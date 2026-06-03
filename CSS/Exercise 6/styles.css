@@ -1,0 +1,80 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f2f2f2;
+}
+
+
+/* Header styling */
+header {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Navigation menu */
+.nav-menu {
+
+    /* Remove bullets */
+    list-style-type: none;
+
+    padding: 0;
+    margin: 0;
+
+    background-color: #333;
+    text-align: center;
+}
+
+
+/* Navigation list items */
+.nav-menu li {
+    display: inline-block;
+    padding: 15px;
+    margin-right: 10px;
+}
+
+
+/* Unvisited links */
+a:link {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Visited links */
+a:visited {
+    color: lightgray;
+}
+
+
+/* Hover effect */
+a:hover {
+    color: yellow;
+}
+
+
+/* Active link */
+a:active {
+    color: red;
+}
+
+
+/* Event list styling */
+.event-list {
+
+    list-style-type: square;
+
+    list-style-position: inside;
+
+    margin-top: 20px;
+}
+
+
+/* Event list items */
+.event-list li {
+    padding: 8px;
+    margin: 5px;
+}

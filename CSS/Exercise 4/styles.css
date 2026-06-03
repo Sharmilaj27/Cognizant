@@ -1,0 +1,56 @@
+/* Body styling */
+body {
+
+    /* Fallback color */
+    background-color: #dfe6e9;
+
+    /* Background image */
+    background-image: url("background.jpg");
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main header */
+.main-header {
+
+    /* Linear gradient */
+    background: linear-gradient(to right, #0066cc, #00ccff);
+
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* Event section */
+.event-section {
+
+    /* RGBA background */
+    background-color: rgba(255, 255, 255, 0.8);
+
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* Heading styling */
+h2 {
+
+    /* HEX color */
+    color: #ff5733;
+}
+
+
+/* Paragraph styling */
+p {
+    color: rgba(0, 0, 0, 0.8);
+    font-size: 18px;
+}

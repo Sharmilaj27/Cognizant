@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Feedback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 450px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+        }
+
+        img {
+            width: 200px;
+            height: 130px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        #feeDisplay,
+        #message,
+        #charCount {
+            font-weight: bold;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Event Feedback Form</h2>
+
+        <!-- Phone Number -->
+        <label>Phone Number:</label>
+        <input type="text"
+            id="phone"
+            onblur="validatePhone()"
+            placeholder="Enter 10-digit number">
+
+        <!-- Event Selection -->
+        <label>Select Event:</label>
+        <select id="eventSelect" onchange="showFee()">
+            <option value="">Choose Event</option>
+            <option value="100">Music Festival</option>
+            <option value="200">Sports Day</option>
+            <option value="150">Food Fair</option>
+        </select>
+
+        <p id="feeDisplay"></p>
+
+        <!-- Feedback -->
+        <label>Feedback:</label>
+        <textarea id="feedback"
+                rows="4"
+                onkeyup="countCharacters()"
+                placeholder="Enter feedback"></textarea>
+
+        <p id="charCount">Characters: 0</p>
+
+        <!-- Image -->
+        <img src="https://via.placeholder.com/200x130"
+            id="eventImage"
+            ondblclick="enlargeImage()"
+            alt="Event Image">
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <button onclick="submitForm()">Submit Feedback</button>
+
+        <p id="message"></p>
+
+    </div>
+    <script>
+
+        // onblur validation
+        function validatePhone() {
+            let phone = document.getElementById("phone").value;
+
+            if(phone.length !== 10 || isNaN(phone)) {
+                alert("Please enter a valid 10-digit phone number");
+            }
+        }
+
+        // onchange event
+        function showFee() {
+            let fee = document.getElementById("eventSelect").value;
+
+            document.getElementById("feeDisplay").innerHTML =
+                "Event Fee: ₹" + fee;
+        }
+
+        // onclick event
+        function submitForm() {
+            document.getElementById("message").innerHTML =
+                "Feedback Submitted Successfully!";
+        }
+
+        // ondblclick event
+        function enlargeImage() {
+            let image = document.getElementById("eventImage");
+
+            image.style.width = "350px";
+            image.style.height = "220px";
+        }
+
+        // keyboard event
+        function countCharacters() {
+            let text =
+                document.getElementById("feedback").value;
+
+            document.getElementById("charCount").innerHTML =
+                "Characters: " + text.length;
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+
+/* Header styling */
+header {
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Navigation styling */
+.nav-menu {
+    list-style-type: none;
+    background-color: #333;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+}
+
+
+/* Navigation items */
+.nav-menu li {
+    display: inline-block;
+    margin: 10px;
+}
+
+
+/* Navigation links */
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Event container */
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+
+/* Event card */
+.eventCard {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+/* Responsive media query */
+@media screen and (max-width: 768px) {
+
+    .nav-menu li {
+        display: block;
+    }
+
+    .eventCard {
+        width: 90%;
+    }
+}

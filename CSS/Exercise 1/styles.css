@@ -1,0 +1,12 @@
+/* Header styles */
+.subheading {
+    color: blue;
+    text-align: center;
+}
+
+/* Content styles */
+.content {
+    font-size: 18px;
+    color: darkgreen;
+    padding: 10px;
+}

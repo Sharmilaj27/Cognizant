@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Local Community Event Portal</h1>
+    </header>
+
+    <!-- Filter Section -->
+    <section class="controls">
+
+        <!-- Category Filter -->
+        <select id="categoryFilter">
+
+            <option value="All">All Categories</option>
+
+            <option value="Music">Music</option>
+
+            <option value="Sports">Sports</option>
+
+        </select>
+
+        <!-- Search Box -->
+        <input type="text"
+               id="searchBox"
+               placeholder="Search event by name">
+
+    </section>
+
+    <!-- Events -->
+    <section id="eventContainer"></section>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
